@@ -1,0 +1,247 @@
+/* h1, p, pre{
+    color: blue;
+}
+div section p{
+    color: brown;
+}
+div>ul{
+    color: aqua;
+}
+h2, h3{
+    border: solid 10px green;
+    width: 120px;
+    padding: 10px;
+    border-radius: 20% 10% 5% 3%;
+    
+}
+
+.A{
+    background: red;
+    max-width: 300px;
+}
+.B{
+    background: black;
+    height: 300px;
+    width: 300px;
+    margin: auto auto;
+    box-shadow: 10px 10px 20px 20px gold inset;
+    text-align: center;
+   
+}
+.B h1 {
+    padding-top: 50%;
+    color: gold;
+    text-shadow: 5px 5px 6px rgb(23, 9, 148);
+    font-family: sans-serif;
+}
+.C {
+    height: 300px;
+    
+    background-image: linear-gradient(to right, rgb(0, 30, 255) 50%, green, red);
+}
+.D {
+    height: 500px;
+    background-image: radial-gradient(200px 200px at right top, red, green);
+}
+.parent {
+    background-color: chartreuse;
+    width: 200px;
+}
+.red {
+    background-color: red;
+    height: 50px;
+    width: 50px;
+}
+.green {
+    background-color: green;
+    height: 50px;
+    width: 50px;
+}
+.blue {
+    background-color: blue;
+    height: 50px;
+    width: 50px;
+
+}
+.float {
+    float: right;
+}
+.clear {
+    clear: both;
+}
+.scroll{
+    width: 200px;
+    height: 200px;
+    overflow: auto;
+}
+.parents{
+    background-color: aqua;
+    height: 200px;
+position: relative;
+
+}
+.one{
+    background-color: brown;
+    height: 50px;
+}
+.two{
+    background-color: chartreuse;
+    height: 50px;
+    position: sticky;
+    left: 10px;
+    top: 10px;
+}
+.three{
+    background-color: darkgreen;
+    height: 50px;
+} */
+
+/* #open , #close{
+    background-color: brown;
+    color: white;
+}
+#conter{
+    background-color: chocolate;
+    color: aqua;
+    width: 200px;
+}
+#conter p:hover {
+    background-color: blueviolet;
+
+}
+.hide{
+    display: none;
+}
+#close{
+    position: absolute;
+    left: 350px;
+} */
+ /* .photo img{
+    width: 200px;
+    height: 200px;
+    
+ }
+ .main img{
+    width: 830px;
+ }
+ .list img{
+     width: 200px;
+    height: 200px;
+ } */
+  /* body{
+    width: 2000px;
+    height: 2000px;
+  }
+  button{
+    background-color: brown;
+    width: 20px;
+    height: 20px;
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    display: none;
+  } */
+/* calc */
+
+/* calc */
+  /* body{
+    background-color: black;
+    
+  }
+  form{
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    margin: auto auto;
+    margin-top: 300px;
+    box-shadow: 0 0 10px 5px greenyellow;
+    border-radius: 5px;
+    gap: 10px;
+
+  }
+  input{
+    height: 40px;
+    background-color: crimson;
+    color: azure;
+    font-size: 16px;
+    border-radius: 5px;
+  }
+  select{
+    background-color: chocolate;
+    color: aqua;
+    font-size: 18px;
+    border-radius: 5px;
+    text-align: center;
+  }
+  option{
+    background-color: darkgreen;
+    border-radius: 5px;
+  }
+  button{
+    background-color: brown;
+    color: chartreuse;
+    height: 30px;
+    width: 80px;
+    margin-left: 300px;
+    margin-top: 15px;
+    border-radius: 5px;
+  }
+  button:hover{
+    background-color: black;
+    transform: scale(1.1);
+    box-shadow: 0 0 3px 2px gold;
+  } */
+  
+  
+/* div{
+    width: 100px;
+    height: 100px;
+}
+#blue{
+    background-color: blue;
+}
+#red{
+    background-color: red;
+}
+#green{
+    background-color: green;
+}
+#black{
+    background-color: black;
+} */
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #333;
+}
+.traffic-light{
+    width: 100px;
+    height: 300px;
+    background-color: #555;
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: column;
+
+}
+.light{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: #444;
+    opacity: 0.3;
+}
+.red{
+    background-color: red;
+}
+.yellow{
+    background-color: yellow;
+}
+.green{
+    background-color: green;
+}
